@@ -1,0 +1,7 @@
+dataset/
+dataset_split/
+*.zip
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+venv
